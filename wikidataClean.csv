@@ -1,0 +1,310 @@
+Monster,Combat level,Hitpoints,Attack level,Defence level,Magic level,Ranged level,Stab defence,Slash defence,Crush defence,Magic defence,Light Ranged defence,Standard Ranged defence,Heavy Ranged defence,Flat armour,Aggressive,XP bonus,Max hit,Element weak to,% Weakness
+DuckMale,1,3,1,1,1,1,-42,-42,-42,-42,-42,-42,-42,0,False,0.0,0,n/a,0%
+ChickenFalador Farm,1,3,1,1,1,1,-42,-42,-42,-42,-42,-42,-42,0,False,0.0,0,n/a,0%
+DuckFemale,1,3,1,1,1,1,-42,-42,-42,-42,-42,-42,-42,0,False,0.0,0,n/a,0%
+Duckling,1,3,1,1,1,1,-42,-42,-42,-42,-42,-42,-42,0,False,0.0,0,n/a,0%
+ChickenNormal,1,3,1,1,1,1,-42,-42,-42,-42,-42,-42,-42,0,False,0.0,0,n/a,0%
+RatRegular,1,2,1,1,1,1,-42,-42,-42,-42,-42,-42,-42,0,False,0.0,0,n/a,0%
+RatStronghold of Security,1,2,1,1,1,1,-42,-42,-42,-42,-42,-42,-42,0,False,0.0,0,n/a,0%
+SpiderCommon,1,2,1,1,1,1,-53,-53,-53,-53,-53,-53,-53,0,False,0.0,0,Fire,50%
+Narf,2,7,1,1,1,1,-5,-5,-5,-5,-5,-5,-5,0,False,0.0,1,n/a,0%
+RabbitTirannwn,2,5,1,1,1,1,-42,-42,-42,-42,-42,-42,-42,0,False,0.0,1,Fire,20%
+Man4,2,7,1,1,1,1,-21,-21,-21,-21,-21,-21,-21,0,False,0.0,1,n/a,0%
+Ram2,2,8,1,1,1,1,-21,-21,-21,-21,-21,-21,-21,0,False,0.0,1,Fire,20%
+Ram1,2,8,1,1,1,1,-21,-21,-21,-21,-21,-21,-21,0,False,0.0,1,Fire,20%
+RamMonastery,2,8,1,1,1,1,-21,-21,-21,-21,-21,-21,-21,0,False,0.0,1,Fire,20%
+RamSheared,2,8,1,1,1,1,-21,-21,-21,-21,-21,-21,-21,0,False,0.0,1,Fire,20%
+Giant spiderLevel 2,2,5,1,1,1,1,-10,-10,-10,-10,-10,-10,-10,0,True,0.0,1,Fire,50%
+GoblinLevel 2,2,5,1,1,1,1,-15,-15,-15,-15,-15,-15,-15,0,False,0.0,1,n/a,0%
+ManVarrock,2,7,1,1,1,1,-21,-21,-21,-21,-21,-21,-21,0,False,0.0,1,n/a,0%
+Man1,2,7,1,1,1,1,-21,-21,-21,-21,-21,-21,-21,0,False,0.0,1,n/a,0%
+Jonny the Beard,2,8,1,1,1,1,0,0,0,0,0,0,0,0,False,0.0,1,n/a,0%
+Man3,2,7,1,1,1,1,-21,-21,-21,-21,-21,-21,-21,0,False,0.0,1,n/a,0%
+Man2,2,7,1,1,1,1,-21,-21,-21,-21,-21,-21,-21,0,False,0.0,1,n/a,0%
+ManKaramja,2,7,1,1,1,1,-21,-21,-21,-21,-21,-21,-21,0,False,0.0,1,n/a,0%
+Jeff,2,7,1,1,1,1,-10,-10,-10,-10,-10,-10,-10,0,False,0.0,1,n/a,0%
+ManFalador,2,7,1,1,1,1,-21,-21,-21,-21,-21,-21,-21,0,False,0.0,1,n/a,0%
+ImpNormal,2,8,1,1,1,1,-42,-42,-42,-42,-42,-42,-42,0,False,0.0,0,Water,10%
+Hengel,2,7,1,1,1,1,-21,-21,-21,-21,-21,-21,-21,0,False,0.0,1,n/a,0%
+ManAl Kharid,2,7,1,1,1,1,0,0,0,0,0,0,0,0,False,0.0,1,n/a,0%
+Ram3,2,8,1,1,1,1,-21,-21,-21,-21,-21,-21,-21,0,False,0.0,1,Fire,20%
+Wormbrain,2,5,1,1,1,1,0,0,0,0,0,0,0,0,False,0.0,1,n/a,0%
+Rusty,2,7,1,1,1,1,-15,-15,-15,-15,-15,-15,-15,0,False,0.0,1,n/a,0%
+SeagullLevel 2,2,6,1,1,1,1,-42,-42,-42,-42,-42,-42,-42,0,False,0.0,0,Air,20%
+Woman1,2,7,1,1,1,1,-21,-21,-21,-21,-21,-21,-21,0,False,0.0,1,n/a,0%
+Woman2,2,7,1,1,1,1,-21,-21,-21,-21,-21,-21,-21,0,False,0.0,1,n/a,0%
+WomanShayzien,2,7,1,1,1,1,-21,-21,-21,-21,-21,-21,-21,0,False,0.0,1,n/a,0%
+Woman3,2,7,1,1,1,1,-21,-21,-21,-21,-21,-21,-21,0,False,0.0,1,n/a,0%
+Anja,2,7,1,1,1,1,-21,-21,-21,-21,-21,-21,-21,0,False,0.0,1,n/a,0%
+Cow3,2,8,1,1,1,1,-21,-21,-21,-21,-21,-21,-21,0,False,0.0,1,n/a,0%
+Cow calf2,2,6,1,1,1,1,-26,-26,-26,-26,-26,-26,-26,0,False,0.0,1,n/a,0%
+Cow1,2,8,1,1,1,1,-21,-21,-21,-21,-21,-21,-21,0,False,0.0,1,n/a,0%
+Cow calfFarmland,2,6,1,1,1,1,-26,-26,-26,-26,-26,-26,-26,0,False,0.0,1,n/a,0%
+Cow2,2,8,1,1,1,1,-21,-21,-21,-21,-21,-21,-21,0,False,0.0,1,n/a,0%
+Cow calf1,2,6,1,1,1,1,-26,-26,-26,-26,-26,-26,-26,0,False,0.0,1,n/a,0%
+WomanVarrock,2,7,1,1,1,1,-21,-21,-21,-21,-21,-21,-21,0,False,0.0,1,n/a,0%
+SeagullLevel 3,3,10,1,1,1,1,-42,-42,-42,-42,-42,-42,-42,0,False,0.0,0,Air,20%
+Zombie rat3,3,5,2,2,1,1,0,0,0,0,0,0,0,0,False,0.0,1,Fire,50%
+Cuffs,3,7,1,3,1,1,5,5,5,5,5,5,5,0,False,0.0,1,n/a,0%
+Zombie rat1,3,5,2,2,1,1,0,0,0,0,0,0,0,0,False,0.0,1,Fire,50%
+Giant rat Tutorial IslandUnused,3,3,1,1,1,1,-100,-100,-100,0,-100,-100,-100,0,False,0.0,2,n/a,0%
+Giant rat Tutorial Island2020,3,3,1,1,1,1,-100,-100,-100,0,-100,-100,-100,0,False,0.0,2,n/a,0%
+Pheasant4 tails,3,5,3,3,1,1,0,0,0,0,0,0,0,0,False,-100.0,1,n/a,0%
+Chicken Tutorial Island,3,3,1,1,1,1,0,0,0,0,0,0,0,0,False,0.0,0,n/a,0%
+Monkey monsterCommon,3,6,2,2,1,1,0,0,0,0,0,0,0,0,False,0.0,1,n/a,0%
+Pheasant1 tail,3,5,3,3,1,1,0,0,0,0,0,0,0,0,False,-100.0,1,n/a,0%
+Pheasant3 tails,3,5,3,3,1,1,0,0,0,0,0,0,0,0,False,-100.0,1,n/a,0%
+Pheasant2 tails,3,5,3,3,1,1,0,0,0,0,0,0,0,0,False,-100.0,1,n/a,0%
+Drunken man,3,7,1,1,1,1,-21,-21,-21,-21,-21,-21,-21,0,False,0.0,1,n/a,0%
+GardenerLevel 3,3,7,2,5,1,1,0,0,0,0,0,0,0,0,False,0.0,1,n/a,0%
+Zombie rat2,3,5,2,2,1,1,0,0,0,0,0,0,0,0,False,0.0,1,Fire,50%
+Giant rat Tutorial IslandUsed,3,3,1,1,1,1,-100,-100,-100,0,-100,-100,-100,0,False,0.0,2,n/a,0%
+Giant ratLevel 3,3,5,2,2,1,1,0,0,0,0,0,0,0,0,True,0.0,1,n/a,0%
+Man level 4Unused,4,13,2,1,1,1,1,1,1,0,0,0,0,0,False,0.0,1,n/a,0%
+Man level 4Normal,4,13,2,1,1,1,1,1,1,0,0,0,0,0,False,0.0,1,n/a,0%
+GardenerLevel 4,4,7,1,7,1,1,0,0,0,0,0,0,0,0,False,0.0,1,n/a,0%
+Snake2,5,6,4,3,1,1,0,0,0,0,0,0,0,0,True,0.0,1,n/a,0%
+MonkLevel 5,5,15,2,3,1,1,0,0,0,0,0,0,0,0,False,0.0,1,n/a,0%
+Snake1,5,6,4,3,1,1,0,0,0,0,0,0,0,0,True,0.0,1,n/a,0%
+Snake3,5,6,4,3,1,1,0,0,0,0,0,0,0,0,True,0.0,1,n/a,0%
+Goblin Goblin VillageGreen,5,12,3,4,1,1,0,0,0,0,0,0,0,0,False,0.0,1,n/a,0%
+HighwaymanNo hood,5,13,2,2,1,1,0,3,2,0,2,2,2,0,True,0.0,1,n/a,0%
+Frog,5,8,5,3,1,1,0,0,0,0,0,0,0,0,False,0.0,1,Earth,40%
+GoblinLevel 5,5,12,3,4,1,1,0,0,0,0,0,0,0,0,False,0.0,1,n/a,0%
+Goblin Vault of WarLevel 5,5,5,7,4,1,1,0,0,0,0,0,0,0,0,False,0.0,1,n/a,0%
+Goblin Goblin VillageRed,5,12,3,4,1,1,0,0,0,0,0,0,0,0,False,0.0,1,n/a,0%
+BoarLevel 5,5,8,5,3,1,1,0,0,0,0,0,0,0,0,False,0.0,1,Fire,20%
+HighwaymanHood,5,13,2,4,1,1,0,3,2,0,2,2,2,0,True,0.0,1,n/a,0%
+MuggerRegular,6,8,5,5,1,1,0,0,0,0,0,0,0,0,True,0.0,1,n/a,0%
+MuggerVarlamore,6,8,5,5,1,1,0,0,0,0,0,0,0,0,True,0.0,1,n/a,0%
+Giant ratLevel 6,6,10,6,2,1,1,0,0,0,0,0,0,0,0,True,0.0,1,n/a,0%
+DwarfWorker 8,7,10,6,6,1,1,0,0,0,5,10,10,10,0,False,0.0,2,n/a,0%
+FarmerStraw hat  brown hair,7,12,3,8,1,1,0,0,0,0,0,0,0,0,False,0.0,1,n/a,0%
+FarmerKhaki shirt  bracers,7,12,3,8,1,1,0,0,0,0,0,0,0,0,False,0.0,1,n/a,0%
+FarmerGreen shirt  long sleeves,7,12,3,8,1,1,0,0,0,0,0,0,0,0,False,0.0,1,n/a,0%
+Dark wizardLevel 7,7,12,5,5,6,1,0,0,0,3,0,0,0,0,True,0.0,2,n/a,0%
+BarbarianLevel 8 Blue Moon Inn,8,14,6,5,1,1,1,1,0,0,0,0,0,0,False,0.0,2,n/a,0%
+Dark warriorLevel 8,8,17,5,5,1,1,96,79,59,0,0,0,0,0,True,0.0,2,n/a,0%
+Wizard,9,14,8,5,10,1,0,0,0,3,0,0,0,0,False,0.0,4,n/a,0%
+BarbarianLevel 9 Sieglinde,9,20,6,3,1,1,9,10,10,-3,5,5,5,0,False,0.0,2,n/a,0%
+Al Kharid warrior,9,19,7,4,1,1,12,15,10,-1,12,12,12,0,False,0.0,2,n/a,0%
+Big frogLevel 10,10,18,8,4,1,1,0,0,0,0,0,0,0,0,False,0.0,2,Earth,25%
+BarbarianLevel 10 Adolpho,10,18,8,3,1,1,0,3,2,-3,2,2,2,0,False,0.0,2,n/a,0%
+BarbarianLevel 10 Gutrune,10,18,8,3,1,1,0,3,2,-3,2,2,2,0,False,0.0,2,n/a,0%
+Guard dwarf2,10,16,8,9,1,1,3,4,4,2,3,3,3,0,False,0.0,2,n/a,0%
+BarbarianLevel 10 Acelin,10,18,8,3,1,1,0,3,2,-3,2,2,2,0,False,0.0,2,n/a,0%
+BarbarianLevel 10 Wotan,10,18,8,3,1,1,0,3,2,-3,2,2,2,0,False,0.0,2,n/a,0%
+BarbarianLevel 10 Lydspor,10,18,8,3,1,1,0,3,2,-3,2,2,2,0,False,0.0,2,n/a,0%
+DwarfMining Guild 3,10,12,8,10,1,1,0,0,0,5,0,0,0,0,False,0.0,2,n/a,0%
+BarbarianLevel 10 Siegfried,10,18,8,3,1,1,0,3,2,-3,2,2,2,0,False,0.0,2,n/a,0%
+BarbarianLevel 10 Adelino,10,18,8,3,1,1,0,3,2,-3,2,2,2,0,False,0.0,2,n/a,0%
+BarbarianLevel 10 Edelschwarz,10,18,8,3,1,1,0,3,2,-3,2,2,2,0,False,0.0,2,n/a,0%
+Guard dwarf1,10,16,8,9,1,1,3,4,4,2,3,3,3,0,False,0.0,2,n/a,0%
+BarbarianLevel 10 Fafner,10,18,8,3,1,1,0,3,2,-3,2,2,2,0,False,0.0,2,n/a,0%
+BarbarianLevel 10 Hagen,10,18,8,3,1,1,0,3,2,-3,2,2,2,0,False,0.0,2,n/a,0%
+DwarfWorker 5,10,12,8,8,1,1,0,0,0,5,10,10,10,0,False,0.0,2,n/a,0%
+DwarfStandard,10,16,8,6,1,1,0,0,0,5,0,0,0,0,False,0.0,2,n/a,0%
+DwarfMining Guild 2,11,16,8,8,1,1,0,0,0,10,0,0,0,0,False,0.0,2,n/a,0%
+DwarfMining Guild 1,11,16,12,8,1,1,0,0,0,5,10,10,10,0,False,0.0,2,n/a,0%
+DwarfWorker 1,11,16,8,8,1,1,0,0,0,5,10,10,10,0,False,0.0,2,n/a,0%
+Goblin Vault of WarLevel 11,11,7,10,7,1,1,0,0,0,0,0,0,0,0,False,0.0,1,n/a,0%
+DwarfWorker 2,11,16,8,8,1,1,0,0,0,5,10,10,10,0,False,0.0,2,n/a,0%
+DwarfWorker 3,11,16,8,8,1,1,0,10,10,10,20,20,20,0,False,0.0,2,n/a,0%
+DwarfWorker 7,11,13,10,8,1,1,0,0,0,5,10,10,10,0,False,0.0,2,n/a,0%
+WolfLevel 11,11,10,10,10,1,1,0,0,0,0,0,0,0,0,False,0.0,2,Fire,25%
+DwarfWorker 6,11,18,8,10,1,1,0,0,0,5,10,10,10,0,False,0.0,2,n/a,0%
+DwarfWorker 4,11,16,8,8,1,1,0,0,0,5,10,10,10,0,False,0.0,2,n/a,0%
+Enraged Boar,12,25,7,5,1,1,0,0,0,0,0,0,0,0,True,0.0,2,n/a,0%
+MinotaurLevel 12,12,10,12,10,1,1,-21,-21,-21,-21,-21,-21,-21,0,False,0.0,2,n/a,0%
+ZombieLevel 13,13,22,8,10,1,1,0,0,0,0,0,0,0,0,True,0.0,2,Fire,50%
+Giant frogLevel 13,13,23,10,6,1,1,0,0,0,0,0,0,0,0,False,0.0,2,Earth,25%
+Goblin Vault of WarLevel 13,13,16,12,7,1,1,4,6,8,4,4,4,4,0,False,0.0,1,n/a,0%
+Air wizard,13,25,5,10,10,0,0,0,0,15,0,0,0,0,False,0.0,1,n/a,0%
+Water wizard,13,25,5,10,10,0,0,0,0,15,0,0,0,0,False,0.0,2,n/a,0%
+Skeleton The Restless Ghost,13,18,10,7,1,1,5,5,-5,0,5,5,5,0,True,-97.5,2,Earth,35%
+Fire wizard,13,25,5,10,10,0,0,0,0,15,0,0,0,0,False,0.0,4,n/a,0%
+Earth wizard,13,25,5,10,10,0,0,0,0,15,0,0,0,0,False,0.0,6,n/a,0%
+Flawed GolemGolem,13,25,7,6,1,1,5,5,0,2,10,10,10,1,False,0.0,3,Earth,35%
+Flawed GolemRubble,13,25,7,6,1,1,5,5,0,2,10,10,10,1,False,0.0,3,Earth,35%
+WolfLevel 14,14,15,10,10,1,1,0,0,0,0,0,0,0,0,False,0.0,2,Fire,25%
+ScorpionLevel 14,14,17,11,11,1,1,5,15,15,0,5,5,5,0,False,0.0,0,Fire,25%
+Unicorn,15,19,11,13,1,1,0,0,0,0,0,0,0,0,False,0.0,2,n/a,0%
+BarbarianLevel 15 Aitan,15,24,15,10,1,15,0,3,2,-3,2,2,2,0,False,0.0,2,n/a,0%
+ThiefVarrock Gang,16,17,14,12,1,1,0,0,0,0,0,0,0,0,False,0.0,2,n/a,0%
+ThiefPort Sarim,16,17,14,12,0,2,0,0,0,0,0,0,0,0,False,0.0,2,n/a,0%
+ThiefStandard,16,17,14,12,1,1,0,0,0,0,0,0,0,0,False,0.0,2,n/a,0%
+Goblin Vault of WarLevel 16,16,22,13,14,1,1,0,0,0,0,0,0,0,0,False,0.0,1,n/a,0%
+ThiefPort Sarim jail,16,17,14,12,1,1,0,0,0,0,0,0,0,0,False,0.0,2,n/a,0%
+BarbarianLevel 17 Alberich,17,24,15,10,1,1,0,3,2,-3,2,2,2,0,False,0.0,2,n/a,0%
+BarbarianLevel 17 Minarch,17,24,15,10,1,1,0,3,2,-3,2,2,2,0,False,0.0,2,n/a,0%
+BarbarianLevel 17 Siegmund,17,24,15,10,1,1,0,3,2,-3,2,2,2,0,False,0.0,2,n/a,0%
+BarbarianLevel 17 Fasolt,17,24,15,10,1,1,0,3,2,-3,2,2,2,0,False,0.0,2,n/a,0%
+BarbarianLevel 17 Brunnhilde,17,24,15,10,1,1,0,3,2,-3,2,2,2,0,False,0.0,2,n/a,0%
+Monk of ZamorakLevel 17,17,10,8,12,25,1,0,0,0,0,0,0,0,0,False,0.0,5,n/a,0%
+Zombie WildernessLevel 18,18,24,13,18,1,1,0,0,0,0,0,0,0,0,True,0.0,2,Fire,50%
+ZombieLevel 18,18,24,13,18,1,1,0,0,0,0,0,0,0,0,True,0.0,2,Fire,50%
+Ghost Melzars Maze1,19,25,13,18,1,1,5,5,5,-5,5,5,5,0,False,0.0,2,Air,50%
+Ghost Melzars Maze3,19,25,13,18,1,1,5,5,5,-5,5,5,5,0,False,0.0,2,Air,50%
+MinotaurUnused,19,13,22,15,1,1,1,1,1,1,0,0,0,0,False,0.0,2,n/a,0%
+Black bear,19,25,15,13,1,1,0,0,0,0,0,0,0,0,False,0.0,3,Fire,30%
+Ghost Melzars Maze2,19,25,13,18,1,1,5,5,5,-5,5,5,5,0,False,0.0,2,Air,50%
+GhostLevel 19,19,25,13,18,1,1,5,5,5,-5,5,5,5,0,True,0.0,2,Air,50%
+Ghost Melzars Maze4,19,25,13,18,1,1,5,5,5,-5,5,5,5,0,False,0.0,2,Air,50%
+GuardFalador battleaxe,19,22,15,16,1,1,5,5,5,-4,5,5,5,0,False,0.0,3,n/a,0%
+Ghost Melzars Maze5,19,25,13,18,1,1,5,5,5,-5,5,5,5,0,False,0.0,2,Air,50%
+Guard Dorics hut,19,22,15,18,1,1,5,5,5,-4,5,5,5,0,False,0.0,3,n/a,0%
+GuardFalador unarmed,19,22,15,16,1,1,5,5,5,-4,5,5,5,0,False,0.0,3,n/a,0%
+Fortress Guard,20,22,18,15,1,1,14,18,14,-4,15,15,15,0,False,0.0,3,n/a,0%
+Dark wizardLevel 20,20,24,17,14,22,1,0,0,0,3,0,0,0,0,True,0.0,2,n/a,0%
+Guard Port Sarim jail1,21,22,19,14,1,1,18,25,19,-4,20,20,20,0,False,0.0,3,n/a,0%
+GuardFalador sword,21,22,19,14,1,1,18,25,19,-4,20,20,20,0,False,0.0,3,n/a,0%
+Guard Port Sarim jail2,21,22,19,14,1,1,18,25,19,-4,20,20,20,0,False,0.0,3,n/a,0%
+Guard Port Sarim jail5,21,22,19,14,1,1,18,25,19,-4,20,20,20,0,False,0.0,3,n/a,0%
+Guard Port Sarim jail4,21,22,19,14,1,1,18,25,19,-4,20,20,20,0,False,0.0,3,n/a,0%
+GuardEdgeville 2,21,22,19,14,1,1,18,25,19,-4,20,20,20,0,False,0.0,3,n/a,0%
+Guard Port Sarim jail3,21,22,19,14,1,1,18,25,19,-4,20,20,20,0,False,0.0,3,n/a,0%
+GuardVarrock 1,21,22,19,14,1,1,24,30,25,-9,25,25,25,0,False,0.0,3,n/a,0%
+GuardVarrock 7,21,22,19,14,1,1,24,30,25,-9,25,25,25,0,False,0.0,3,n/a,0%
+SkeletonLevel 21,21,24,17,17,1,1,5,5,-5,0,5,5,5,0,True,0.0,3,Earth,35%
+GuardVarrock 3,21,22,19,14,1,1,24,30,25,-9,25,25,25,0,False,0.0,3,n/a,0%
+GuardVarrock 6,21,22,19,14,1,1,24,30,25,-9,25,25,25,0,False,0.0,3,n/a,0%
+GuardVarrock 4,21,22,19,14,1,1,24,30,25,-9,25,25,25,0,False,0.0,3,n/a,0%
+GuardVarrock 5,21,22,19,14,1,1,24,30,25,-9,25,25,25,0,False,0.0,3,n/a,0%
+GuardEdgeville 3,21,22,19,14,1,1,18,25,19,-4,20,20,20,0,False,0.0,3,n/a,0%
+GuardEdgeville 4,21,22,19,14,1,1,18,25,19,-4,20,20,20,0,False,0.0,3,n/a,0%
+GuardEdgeville 1,21,22,19,14,1,1,18,25,19,-4,20,20,20,0,False,0.0,3,n/a,0%
+GuardVarrock 2,21,22,19,14,1,1,24,30,25,-9,25,25,25,0,False,0.0,3,n/a,0%
+Grizzly bearLevel 21,21,27,17,15,1,1,0,0,0,0,0,0,0,0,True,0.0,3,Fire,20%
+Skeleton Melzars Maze1,22,29,15,17,1,1,9,11,-2,1,4,4,4,0,True,0.0,3,Earth,35%
+Shantay Guard,22,32,17,16,0,0,12,15,18,6,15,15,15,0,True,0.0,3,n/a,0%
+Guard Bandit,22,27,17,17,1,1,4,8,5,1,4,4,4,0,True,0.0,3,n/a,0%
+Skeleton Melzars Maze3,22,29,15,17,1,1,9,11,-2,1,4,4,4,0,True,0.0,3,Earth,35%
+SkeletonLevel 22,22,29,15,17,1,1,5,5,-5,0,5,5,5,0,True,0.0,3,Earth,35%
+Monk of ZamorakLevel 22,22,20,18,22,25,1,0,0,0,0,0,0,0,0,False,0.0,5,n/a,0%
+Skeleton Draynor Manor,22,29,15,17,1,1,9,11,-2,1,4,4,4,0,True,-97.5,3,Earth,35%
+Skeleton Melzars Maze2,22,29,15,17,1,1,9,11,-2,1,4,4,4,0,True,0.0,3,Earth,35%
+GuardFalador longbow,22,22,15,16,1,26,5,5,5,-4,5,5,5,0,False,0.0,3,n/a,0%
+BanditLevel 22,22,27,17,17,1,1,0,3,2,0,0,0,0,0,True,0.0,3,n/a,0%
+GuardFalador crossbow,22,22,15,16,1,26,13,17,14,-4,15,15,15,0,False,0.0,3,n/a,0%
+Weaponsmaster,23,20,21,21,1,1,21,23,21,-6,20,20,20,0,False,0.0,3,n/a,0%
+PiratePort Sarim,23,20,20,20,1,1,0,1,0,0,0,0,0,0,False,0.0,3,n/a,0%
+Zombie WildernessLevel 24,24,30,19,16,1,1,9,8,12,10,11,11,11,0,True,0.0,2,Fire,50%
+ZombieLevel 24,24,30,19,16,1,1,9,8,12,10,11,11,11,0,True,0.0,2,Fire,50%
+Zombie Melzars Maze,24,30,19,16,1,1,9,8,12,10,11,11,11,0,True,0.0,3,Fire,50%
+SpiderStronghold of Security,24,22,21,21,1,1,53,53,53,53,53,53,53,0,False,0.0,0,Fire,50%
+Warrior ThievingBlonde,24,20,22,22,1,1,40,41,37,-10,38,38,38,0,False,0.0,3,n/a,0%
+Warrior ThievingGoatee,24,20,22,22,1,1,40,41,37,-10,38,38,38,0,False,0.0,3,n/a,0%
+Warrior ThievingApricot,24,20,22,22,1,1,40,41,37,-10,38,38,38,0,False,0.0,3,n/a,0%
+Warrior ThievingBrown,24,20,22,22,1,1,40,41,37,-10,38,38,38,0,False,0.0,3,n/a,0%
+Warrior ThievingBald,24,20,22,22,1,1,40,41,37,-10,38,38,38,0,False,0.0,3,n/a,0%
+Warrior ThievingWind braids,24,20,22,22,1,1,40,41,37,-10,38,38,38,0,False,0.0,3,n/a,0%
+SkeletonLevel 25,25,17,24,24,1,1,9,11,-2,1,4,4,4,0,True,0.0,3,Earth,35%
+Ancient GuardianGolem,25,40,25,25,1,1,40,40,0,5,30,30,30,0,True,0.0,7,n/a,0%
+Black GuardLevel 25,25,30,20,20,1,1,3,4,4,2,3,3,3,0,False,0.0,3,n/a,0%
+Goblin Vault of WarLevel 25,25,26,22,17,1,1,14,16,18,14,14,14,14,0,False,0.0,1,n/a,0%
+Ancient GuardianRubble,25,40,25,25,1,1,40,40,0,5,30,30,30,0,True,0.0,7,n/a,0%
+PirateAsgarnian Ice Dungeon,26,23,23,23,1,1,3,2,0,0,0,0,0,0,False,0.0,3,n/a,0%
+Jail guard1,26,32,19,21,1,1,8,9,10,4,9,9,9,0,False,0.0,3,n/a,0%
+Jail guard4,26,32,19,21,1,1,8,9,10,4,9,9,9,0,False,0.0,3,n/a,0%
+Jail guard3,26,32,19,21,1,1,8,9,10,4,9,9,9,0,False,0.0,3,n/a,0%
+Jail guard2,26,32,19,21,1,1,8,9,10,4,9,9,9,0,False,0.0,3,n/a,0%
+Giant ratLevel 26,26,25,22,22,1,1,0,0,0,0,0,0,0,0,True,0.0,1,n/a,0%
+Giant spiderLevel 27,27,32,20,21,1,1,0,0,0,0,0,0,0,0,True,0.0,1,Fire,50%
+MinotaurLevel 27,27,22,23,25,1,1,-10,-10,-10,-21,-10,-10,-10,0,False,0.0,2,n/a,0%
+Delrith,27,7,32,27,1,1,0,0,0,0,0,0,0,0,False,0.0,3,n/a,0%
+Flesh CrawlerLevel 28,28,25,60,10,1,1,15,15,15,15,15,15,15,0,True,0.0,1,Fire,20%
+Hill Giant1,28,35,18,26,1,1,0,0,0,0,0,0,0,0,True,0.0,4,Earth,25%
+Hill Giant2,28,35,18,26,1,1,0,0,0,0,0,0,0,0,True,0.0,4,Earth,25%
+Hill Giant3,28,35,18,26,1,1,0,0,0,0,0,0,0,0,True,0.0,4,Earth,25%
+Hill Giant4,28,35,18,26,1,1,0,0,0,0,0,0,0,0,True,0.0,4,Earth,25%
+Hill Giant5,28,35,18,26,1,1,0,0,0,0,0,0,0,0,True,0.0,4,Earth,25%
+HobgoblinHobgoblin khaki,28,29,22,24,1,1,0,0,0,0,0,0,0,0,True,0.0,3,n/a,0%
+HobgoblinHobgoblin grey,28,29,22,24,1,1,0,0,0,0,0,0,0,0,True,0.0,3,n/a,0%
+HobgoblinHobgoblin,28,29,22,24,1,1,0,0,0,0,0,0,0,0,True,0.0,3,n/a,0%
+Hill GiantScimitar and singlet,28,35,18,26,1,1,0,0,0,0,0,0,0,0,True,0.0,4,Earth,25%
+HobgoblinHobgoblin brown,28,29,22,24,1,1,0,0,0,0,0,0,0,0,True,0.0,3,n/a,0%
+Hill Giant6,28,35,18,26,1,1,0,0,0,0,0,0,0,0,True,0.0,4,Earth,25%
+Hill GiantHammer,28,35,18,26,1,1,0,0,0,0,0,0,0,0,True,0.0,4,Earth,25%
+Hill GiantBrassard,28,35,18,26,1,1,0,0,0,0,0,0,0,0,True,0.0,4,Earth,25%
+Gunthor the brave,29,35,22,25,1,1,12,14,10,-1,11,11,11,0,True,0.0,4,n/a,0%
+Mind GolemGolem,30,40,14,25,1,1,5,5,0,2,10,10,10,1,False,0.0,5,Earth,35%
+Mind GolemRubble,30,40,14,25,1,1,5,5,0,2,10,10,10,1,False,0.0,5,Earth,35%
+Zombie Stronghold of SecurityLevel 30,30,30,25,20,1,1,0,0,0,0,0,0,0,0,True,0.0,4,Fire,50%
+Brutus,30,58,12,10,8,1,-7,-7,-7,-3,-7,-7,-7,0,True,100.0,19,Earth,25%
+Outlaw2,32,20,35,25,1,1,0,0,0,0,0,0,0,0,False,-97.5,3,n/a,0%
+Outlaw7,32,20,35,25,1,1,0,0,0,0,0,0,0,0,False,-97.5,3,n/a,0%
+Outlaw6,32,20,35,25,1,1,0,0,0,0,0,0,0,0,False,-97.5,3,n/a,0%
+Outlaw9,32,20,35,25,1,1,0,0,0,0,0,0,0,0,False,-97.5,3,n/a,0%
+King Scorpion,32,30,30,23,1,1,5,15,15,0,5,5,5,0,True,0.0,4,Fire,20%
+Outlaw3,32,20,35,25,1,1,0,0,0,0,0,0,0,0,False,-97.5,3,n/a,0%
+Outlaw1,32,20,35,25,1,1,0,0,0,0,0,0,0,0,False,-97.5,3,n/a,0%
+Outlaw4,32,20,35,25,1,1,0,0,0,0,0,0,0,0,False,-97.5,3,n/a,0%
+Outlaw8,32,20,35,25,1,1,0,0,0,0,0,0,0,0,False,-97.5,3,n/a,0%
+Outlaw5,32,20,35,25,1,1,0,0,0,0,0,0,0,0,False,-97.5,3,n/a,0%
+Outlaw10,32,20,35,25,1,1,0,0,0,0,0,0,0,0,False,-97.5,3,n/a,0%
+Black KnightHostile  male,33,42,25,25,1,1,73,76,70,-11,72,72,72,0,True,0.0,4,n/a,0%
+Black KnightPassive  female,33,42,25,25,1,1,73,76,70,-11,72,72,72,0,True,0.0,4,n/a,0%
+Black knight Port Sarim jail,33,42,25,25,1,1,73,76,70,-11,72,72,72,0,False,0.0,4,n/a,0%
+Speedy Keith,34,37,32,27,1,1,9,8,10,0,0,0,0,0,False,0.0,4,n/a,0%
+Black Heather,34,37,32,27,1,1,9,8,10,0,0,0,0,0,False,0.0,4,n/a,0%
+Count Draynor,34,35,30,30,1,1,2,1,3,0,0,0,0,0,True,-97.5,3,n/a,0%
+Deadly red spider,34,35,30,30,1,1,15,16,7,12,16,16,16,0,True,0.0,3,Fire,40%
+Donny the lad,34,37,32,27,1,1,9,8,10,0,0,0,0,0,False,0.0,4,n/a,0%
+Ithoi the NavigatorAttackable,35,55,1,30,30,1,0,0,0,0,0,0,0,0,True,-97.5,6,n/a,0%
+Flesh CrawlerLevel 35,35,25,80,10,1,1,15,15,15,15,15,15,15,0,True,0.0,1,Fire,20%
+White KnightInitiate m,36,52,27,21,1,1,83,76,70,-11,74,74,54,0,False,0.0,6,n/a,0%
+White KnightInitiate f,36,52,27,21,1,1,83,76,70,-11,74,74,54,0,False,0.0,6,n/a,0%
+Growthling,37,10,40,40,1,1,0,0,0,0,0,0,0,0,True,0.0,5,n/a,0%
+ScorpionLevel 37,37,37,31,31,1,1,35,15,15,30,35,35,35,0,False,0.0,0,Fire,25%
+White KnightProselyte m,38,52,30,25,1,1,83,76,70,-11,74,74,54,0,False,0.0,6,n/a,0%
+White KnightProselyte f,38,52,30,25,1,1,83,76,70,-11,74,74,54,0,False,0.0,6,n/a,0%
+White KnightAcolyte f,39,52,32,27,1,1,83,76,70,-11,74,74,54,0,False,0.0,6,n/a,0%
+White KnightAcolyte m,39,52,32,27,1,1,83,76,70,-11,74,74,54,0,False,0.0,6,n/a,0%
+Flesh CrawlerLevel 41,41,25,100,10,1,1,15,15,15,15,15,15,15,0,True,0.0,1,Fire,20%
+HobgoblinHobgoblin armed,42,49,33,36,1,1,1,1,0,0,0,0,0,0,True,0.0,3,n/a,0%
+White KnightPartisan f,42,55,32,27,1,1,83,76,70,-11,85,85,65,0,False,0.0,6,n/a,0%
+Moss giantLevel 42,42,60,30,30,1,1,0,0,0,0,0,0,0,0,True,0.0,6,Fire,50%
+White KnightPartisan m,42,55,32,27,1,1,83,76,70,-11,85,85,65,0,False,0.0,6,n/a,0%
+Melzar the Mad,43,44,37,34,40,1,0,0,0,0,0,0,0,0,True,0.0,5,n/a,0%
+Zombie Stronghold of SecurityLevel 44,44,40,35,40,1,1,0,0,22,0,0,0,0,0,True,0.0,4,Fire,50%
+SkeletonLevel 45,45,59,32,36,1,1,9,11,-2,1,4,4,4,0,True,0.0,3,Earth,35%
+Chaos dwarf,48,61,38,28,1,1,40,34,25,10,35,35,35,0,True,0.0,6,n/a,0%
+CatableponLevel 49,49,40,45,40,60,1,40,30,20,20,40,40,40,0,True,0.0,6,n/a,0%
+Body GolemRubble,50,60,33,45,1,1,5,5,0,2,10,10,10,2,False,0.0,7,Earth,35%
+Giant spiderLevel 50,50,50,41,31,1,1,10,10,10,10,10,10,10,0,True,0.0,1,Fire,50%
+Body GolemGolem,50,60,33,45,1,1,5,5,0,2,10,10,10,2,False,0.0,7,Earth,35%
+Zombie Stronghold of SecurityLevel 53,53,50,55,48,1,1,19,18,0,20,21,21,21,0,True,0.0,4,Fire,50%
+Ice giantAsgarnia Ice Dungeon 2,53,70,40,40,1,1,0,3,2,0,0,0,0,0,True,0.0,7,Fire,100%
+Ice giant2,53,70,40,40,1,1,0,3,2,0,0,0,0,0,True,0.0,7,Fire,100%
+Ice giant3,53,70,40,40,1,1,0,3,2,0,0,0,0,0,True,0.0,7,Fire,100%
+Ice giantAsgarnia Ice Dungeon 1,53,70,40,40,1,1,0,3,2,0,0,0,0,0,True,0.0,7,Fire,100%
+Ice giant1,53,70,40,40,1,1,0,3,2,0,0,0,0,0,True,0.0,7,Fire,100%
+Ice warriorNormal,57,59,47,47,1,1,30,40,20,10,30,30,30,0,True,0.0,6,Fire,100%
+Ice warriorAsgarnia Ice Dungeon,57,59,47,47,1,1,30,40,20,10,30,30,30,0,True,0.0,6,Fire,100%
+ScorpionLevel 59,59,55,50,50,1,1,5,15,15,0,55,55,55,0,False,0.0,0,Fire,25%
+Skeleton Stronghold of Security1,60,70,50,40,1,1,35,35,-5,0,35,35,35,0,True,0.0,10,Earth,35%
+Skeleton Stronghold of Security2,60,70,50,40,1,1,35,35,-5,0,35,35,35,0,True,0.0,10,Earth,35%
+Skeleton Stronghold of Security3,60,70,50,40,1,1,35,35,-5,0,35,35,35,0,True,0.0,10,Earth,35%
+CatableponLevel 64,64,70,55,50,45,1,50,40,30,30,50,50,50,0,True,0.0,6,n/a,0%
+Skeleton Stronghold of Security4,68,70,60,60,1,1,35,35,-5,0,35,35,35,0,True,0.0,10,Earth,35%
+CatableponLevel 68,68,50,65,60,60,1,50,40,30,30,50,50,50,0,True,0.0,6,n/a,0%
+AnkouLevel 75,75,60,70,60,1,1,0,0,0,0,0,0,0,0,True,0.0,8,Air,40%
+GhostLevel 76,76,75,63,68,1,1,45,45,5,-5,45,45,45,0,True,0.0,2,Air,50%
+GhostLevel 77,77,80,63,68,1,1,55,55,5,55,55,55,55,0,True,0.0,2,Air,50%
+Ogress Warrior2,82,82,68,82,60,1,10,12,12,14,16,16,16,0,True,0.0,8,Earth,20%
+Ogress Warrior1,82,82,68,82,60,1,10,12,12,14,16,16,16,0,True,0.0,8,Earth,20%
+Lesser demonLevel 82,82,79,68,71,1,1,0,0,0,-10,0,0,0,0,True,0.0,8,Water,40%
+Lesser demon Melzars Maze,82,79,68,71,1,1,0,0,0,-10,0,0,0,0,True,0.0,8,Water,40%
+AnkouLevel 82,82,65,80,70,1,1,0,0,0,0,0,0,0,0,True,0.0,8,Air,40%
+Ogress Shaman,82,82,68,82,68,1,12,14,14,16,8,8,8,0,True,0.0,8,Earth,20%
+Elvarg,83,80,70,70,70,1,20,40,40,30,20,20,20,0,True,0.0,70,Water,30%
+Skeleton Stronghold of Security5,85,77,74,74,1,1,79,31,20,5,70,70,70,0,True,0.0,10,Earth,35%
+Skeleton Stronghold of Security6,85,77,74,74,1,1,79,31,20,5,70,70,70,0,True,0.0,10,Earth,35%
+Skeleton Stronghold of Security7,85,77,74,74,1,1,79,31,20,5,70,70,70,0,True,0.0,10,Earth,35%
+AnkouLevel 86,86,70,75,80,1,1,0,0,0,0,0,0,0,0,True,0.0,8,Air,40%
+Greater demonLevel 92,92,87,76,81,1,1,0,0,0,-10,0,0,0,0,True,0.0,9,Water,40%
+Obor,106,120,90,60,1,120,35,40,45,20,20,20,20,0,True,7.5,26,Earth,20%
+Bryophyta,128,115,130,100,90,1,0,0,0,0,0,0,0,0,True,2.5,16,Fire,50%
+ShadeStronghold of Security,159,170,130,130,1,1,0,0,0,0,0,0,0,-3,False,-97.5,14,n/a,0%
+Evil Chicken,159,120,1,126,200,1,0,0,0,0,0,0,0,0,False,-97.5,21,n/a,0%
+Zombie Sepulchre of Death,159,170,130,130,1,1,0,0,0,0,0,0,0,0,False,-97.5,14,n/a,0%
