@@ -1,0 +1,240 @@
+scrape no. 0	Zip Code: 60656
+
+https://www.gasbuddy.com/station/13658 Shell
+https://www.gasbuddy.com/station/69375 BP
+scrape no. 1	Zip Code: 60706
+
+https://www.gasbuddy.com/station/208273 Shell
+https://www.gasbuddy.com/station/19357 Mobil
+https://www.gasbuddy.com/station/36413 Mobil
+https://www.gasbuddy.com/station/202691 Impact Fuel
+https://www.gasbuddy.com/station/202466 Shell
+https://www.gasbuddy.com/station/31880 BP
+https://www.gasbuddy.com/station/16445 Shell
+https://www.gasbuddy.com/station/16447 BP
+https://www.gasbuddy.com/station/16446 Exxon
+https://www.gasbuddy.com/station/19338 Shell
+scrape no. 2	Zip Code: 60630
+
+https://www.gasbuddy.com/station/30369 BP
+https://www.gasbuddy.com/station/16379 Amoco
+https://www.gasbuddy.com/station/21808 Exxon
+https://www.gasbuddy.com/station/22153 Mobil
+https://www.gasbuddy.com/station/19158 Shell
+https://www.gasbuddy.com/station/29337 Mobil
+https://www.gasbuddy.com/station/192017 Mobil
+https://www.gasbuddy.com/station/12399 Exxon
+https://www.gasbuddy.com/station/21806 BP
+https://www.gasbuddy.com/station/29338 Shell
+https://www.gasbuddy.com/station/29734 BP
+scrape no. 3	Zip Code: 60646
+
+https://www.gasbuddy.com/station/195582 BP
+https://www.gasbuddy.com/station/21807 BP
+https://www.gasbuddy.com/station/202446 Exxon
+scrape no. 4	Zip Code: 60068
+
+https://www.gasbuddy.com/station/19334 BP
+https://www.gasbuddy.com/station/19896 Thorntons
+https://www.gasbuddy.com/station/19761 Shell
+https://www.gasbuddy.com/station/30372 Marathon
+https://www.gasbuddy.com/station/29408 Mobil
+https://www.gasbuddy.com/station/19631 Shell
+https://www.gasbuddy.com/station/30370 Shell
+scrape no. 5	Zip Code: 60634
+
+https://www.gasbuddy.com/station/16377 Shell
+https://www.gasbuddy.com/station/25580 Shell
+https://www.gasbuddy.com/station/16393 Shell
+https://www.gasbuddy.com/station/16384 BP
+https://www.gasbuddy.com/station/119526 BP
+https://www.gasbuddy.com/station/78353 BP
+https://www.gasbuddy.com/station/25629 BP
+scrape no. 6	Zip Code: 60018
+
+https://www.gasbuddy.com/station/207842 SNK
+https://www.gasbuddy.com/station/19424 Mobil
+https://www.gasbuddy.com/station/27585 Sam's Club
+https://www.gasbuddy.com/station/10237 BP
+https://www.gasbuddy.com/station/19163 Exxon
+https://www.gasbuddy.com/station/14549 Mobil
+https://www.gasbuddy.com/station/13759 Mobil
+https://www.gasbuddy.com/station/212615 Mobil
+https://www.gasbuddy.com/station/19164 Exxon
+https://www.gasbuddy.com/station/27658 BP
+https://www.gasbuddy.com/station/202263 Mobil
+https://www.gasbuddy.com/station/16412 Speedway
+https://www.gasbuddy.com/station/19948 Shell
+https://www.gasbuddy.com/station/205584 Mobil
+https://www.gasbuddy.com/station/19914 Mobil
+https://www.gasbuddy.com/station/19915 Shell
+https://www.gasbuddy.com/station/69758 Mobil
+https://www.gasbuddy.com/station/19271 Mobil
+https://www.gasbuddy.com/station/197337 BP
+scrape no. 7	Zip Code: 60176
+
+https://www.gasbuddy.com/station/10960 Mobil
+https://www.gasbuddy.com/station/10959 Mobil
+https://www.gasbuddy.com/station/126935 BP
+https://www.gasbuddy.com/station/75290 Mobil
+https://www.gasbuddy.com/station/79103 BP
+https://www.gasbuddy.com/station/6461 Shell
+https://www.gasbuddy.com/station/19272 Shell
+https://www.gasbuddy.com/station/79104 Phillips 66
+scrape no. 8	Zip Code: 60638
+
+https://www.gasbuddy.com/station/15533 Costco
+https://www.gasbuddy.com/station/16458 Gas N Wash
+https://www.gasbuddy.com/station/16456 BP
+https://www.gasbuddy.com/station/16457 Gas N Wash
+https://www.gasbuddy.com/station/212755 Gas N Wash
+https://www.gasbuddy.com/station/9939 BP
+https://www.gasbuddy.com/station/75726 Shell
+https://www.gasbuddy.com/station/13093 Mobil
+https://www.gasbuddy.com/station/9942 BP
+https://www.gasbuddy.com/station/9943 Shell
+https://www.gasbuddy.com/station/186301 Amoco
+scrape no. 9	Zip Code: 60402
+
+https://www.gasbuddy.com/station/28216 SNK
+https://www.gasbuddy.com/station/28217 CITGO
+https://www.gasbuddy.com/station/9695 Shell
+https://www.gasbuddy.com/station/9735 Shell
+https://www.gasbuddy.com/station/9724 Shell
+https://www.gasbuddy.com/station/16343 CITGO
+https://www.gasbuddy.com/station/16347 Shell
+https://www.gasbuddy.com/station/13800 BP
+https://www.gasbuddy.com/station/14177 Shell
+https://www.gasbuddy.com/station/14168 Shell
+https://www.gasbuddy.com/station/14165 BP
+https://www.gasbuddy.com/station/16348 Mobil
+https://www.gasbuddy.com/station/202145 Exxon
+https://www.gasbuddy.com/station/16344 Mobil
+https://www.gasbuddy.com/station/16342 Exxon
+https://www.gasbuddy.com/station/91765 Clark
+https://www.gasbuddy.com/station/16345 BP
+scrape no. 10	Zip Code: 60804
+
+https://www.gasbuddy.com/station/69356 Sam's Club
+https://www.gasbuddy.com/station/188820 SNK
+https://www.gasbuddy.com/station/19952 Mobil
+https://www.gasbuddy.com/station/16408 CITGO
+https://www.gasbuddy.com/station/28219 BP
+https://www.gasbuddy.com/station/16407 Shell
+https://www.gasbuddy.com/station/31427 CITGO
+https://www.gasbuddy.com/station/9694 Thorntons
+https://www.gasbuddy.com/station/115176 BP
+https://www.gasbuddy.com/station/9691 BP
+https://www.gasbuddy.com/station/9696 Food4Less
+https://www.gasbuddy.com/station/16409 BP
+https://www.gasbuddy.com/station/207611 Gas N Wash
+https://www.gasbuddy.com/station/200885 Speedway
+https://www.gasbuddy.com/station/9736 Shell
+https://www.gasbuddy.com/station/31426 BP
+https://www.gasbuddy.com/station/19942 BP
+https://www.gasbuddy.com/station/1992 Shell
+https://www.gasbuddy.com/station/201113 Thorntons
+https://www.gasbuddy.com/station/162950 ARCO
+scrape no. 11	Zip Code: 60632
+
+https://www.gasbuddy.com/station/27176 Marathon
+https://www.gasbuddy.com/station/194088 Thorntons
+https://www.gasbuddy.com/station/15796 CITGO
+https://www.gasbuddy.com/station/9726 Amoco
+https://www.gasbuddy.com/station/16403 Shell
+https://www.gasbuddy.com/station/33834 CITGO
+https://www.gasbuddy.com/station/24611 Shell
+https://www.gasbuddy.com/station/33833 BP
+https://www.gasbuddy.com/station/213927 Shell
+https://www.gasbuddy.com/station/16367 Shell
+https://www.gasbuddy.com/station/82613 BP
+https://www.gasbuddy.com/station/9941 Exxon
+https://www.gasbuddy.com/station/19100 BP
+https://www.gasbuddy.com/station/24614 Clark
+https://www.gasbuddy.com/station/11538 BP
+https://www.gasbuddy.com/station/11534 CITGO
+https://www.gasbuddy.com/station/27223 Road Ranger
+https://www.gasbuddy.com/station/27221 Clark
+https://www.gasbuddy.com/station/11540 Shell
+https://www.gasbuddy.com/station/16405 BP
+scrape no. 12	Zip Code: 60629
+
+https://www.gasbuddy.com/station/33165 SNK
+https://www.gasbuddy.com/station/27217 SNK
+https://www.gasbuddy.com/station/24615 BP
+https://www.gasbuddy.com/station/33835 Shell
+https://www.gasbuddy.com/station/11539 Shell
+https://www.gasbuddy.com/station/68515 CITGO
+https://www.gasbuddy.com/station/11497 BP
+https://www.gasbuddy.com/station/11498 BP
+https://www.gasbuddy.com/station/16402 BP
+https://www.gasbuddy.com/station/14842 Shell
+https://www.gasbuddy.com/station/27219 CITGO
+https://www.gasbuddy.com/station/24610 Mobil
+https://www.gasbuddy.com/station/27218 CITGO
+https://www.gasbuddy.com/station/33166 Phillips 66
+https://www.gasbuddy.com/station/195792 AP Advanced
+scrape no. 13	Zip Code: 60652
+
+https://www.gasbuddy.com/station/11499 BP
+https://www.gasbuddy.com/station/24608 Amoco
+https://www.gasbuddy.com/station/9940 AP Advanced
+https://www.gasbuddy.com/station/36227 BP
+https://www.gasbuddy.com/station/24609 CITGO
+https://www.gasbuddy.com/station/12152 Falcon Fuel
+https://www.gasbuddy.com/station/16401 CITGO
+https://www.gasbuddy.com/station/206762 Togo
+https://www.gasbuddy.com/station/14815 CITGO
+scrape no. 14	Zip Code: 60459
+
+https://www.gasbuddy.com/station/16356 SNK
+https://www.gasbuddy.com/station/13771 Burbank Gas
+https://www.gasbuddy.com/station/16354 CITGO
+https://www.gasbuddy.com/station/187781 Gulf
+https://www.gasbuddy.com/station/151 Rebel
+https://www.gasbuddy.com/station/13785 CITGO
+https://www.gasbuddy.com/station/1110 7-Eleven
+https://www.gasbuddy.com/station/10161 Mobil
+https://www.gasbuddy.com/station/149 Shell
+https://www.gasbuddy.com/station/15535 BP
+scrape no. 15	Zip Code: 60525
+
+https://www.gasbuddy.com/station/13903 Sam's Club
+https://www.gasbuddy.com/station/4661 CITGO
+https://www.gasbuddy.com/station/71446 BP
+https://www.gasbuddy.com/station/193781 Shell
+https://www.gasbuddy.com/station/213384 Mobil
+https://www.gasbuddy.com/station/19261 Exxon
+https://www.gasbuddy.com/station/16410 Fuller's Gas & Quick Lube
+https://www.gasbuddy.com/station/13078 Mobil
+https://www.gasbuddy.com/station/13542 Shell
+https://www.gasbuddy.com/station/19263 Shell
+https://www.gasbuddy.com/station/19623 Shell
+https://www.gasbuddy.com/station/25032 BP
+https://www.gasbuddy.com/station/13025 Shell
+https://www.gasbuddy.com/station/14940 Mobil
+https://www.gasbuddy.com/station/25038 Compass Fuel
+https://www.gasbuddy.com/station/123213 Amoco
+https://www.gasbuddy.com/station/195196 BP
+scrape no. 16	Zip Code: 60534
+
+https://www.gasbuddy.com/station/25036 CITGO
+https://www.gasbuddy.com/station/25035 Mobil
+https://www.gasbuddy.com/station/19887 Mobil
+scrape no. 17	Zip Code: 60501
+
+https://www.gasbuddy.com/station/7729 Speedway
+https://www.gasbuddy.com/station/175454 Shell
+https://www.gasbuddy.com/station/192626 CITGO
+https://www.gasbuddy.com/station/16459 BP
+https://www.gasbuddy.com/station/16461 Shell
+https://www.gasbuddy.com/station/15621 Shell
+https://www.gasbuddy.com/station/7730 Thorntons
+scrape no. 18	Zip Code: 60455
+
+https://www.gasbuddy.com/station/10159 SNK
+https://www.gasbuddy.com/station/189785 Pilot
+https://www.gasbuddy.com/station/13751 BP
+https://www.gasbuddy.com/station/13769 Mobil
+https://www.gasbuddy.com/station/13042 Shell
+https://www.gasbuddy.com/station/195057 Speedway
